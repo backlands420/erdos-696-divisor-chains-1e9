@@ -1,0 +1,12 @@
+[1,100000000] sum_h=188002209 sum_Hprime=232473132 max_h=6 max_Hprime=21
+[1,100000000] sum_h=188002209 sum_Hprime=232473132 max_h=6 max_Hprime=21
+[930000000,932000000] sum_h=3795990 sum_Hprime=4709937 max_h=5 max_Hprime=25
+[930000000,932000000] sum_h=3795990 sum_Hprime=4709937 max_h=5 max_Hprime=25
+[999000000,1000000000] sum_h=1898241 sum_Hprime=2355611 max_h=5 max_Hprime=19
+[999000000,1000000000] sum_h=1898241 sum_Hprime=2355611 max_h=5 max_Hprime=19
+[500000000,501000000] sum_h=1895003 sum_Hprime=2349708 max_h=5 max_Hprime=18
+[500000000,501000000] sum_h=1895003 sum_Hprime=2349708 max_h=5 max_Hprime=18
+
+real	4m6.437s
+user	5m51.320s
+sys	0m5.542s
