@@ -1,0 +1,27 @@
+X=10 sum_h=11 sum_Hprime=11 max_Hprime_over_h=1.000000 at=2
+ h counts: 0:1(first 1) 1:7(first 2) 2:2(first 6)
+ H' counts: 0:1(first 1) 1:7(first 2) 2:2(first 6)
+X=100 sum_h=152 sum_Hprime=170 max_Hprime_over_h=2.500000 at=60
+ h counts: 0:1(first 1) 1:49(first 2) 2:47(first 6) 3:3(first 42)
+ H' counts: 0:1(first 1) 1:48(first 2) 2:36(first 6) 3:11(first 12) 4:3(first 36) 5:1(first 60)
+X=1000 sum_h=1697 sum_Hprime=2001 max_Hprime_over_h=3.000000 at=300
+ h counts: 0:1(first 1) 1:392(first 2) 2:516(first 6) 3:91(first 42)
+ H' counts: 0:1(first 1) 1:373(first 2) 2:386(first 6) 3:142(first 12) 4:71(first 36) 5:19(first 60) 6:6(first 300) 7:1(first 420) 8:1(first 840)
+X=10000 sum_h=17717 sum_Hprime=21384 max_Hprime_over_h=3.500000 at=4080
+ h counts: 0:1(first 1) 1:3607(first 2) 2:5095(first 6) 3:1268(first 42) 4:29(first 1218)
+ H' counts: 0:1(first 1) 1:3298(first 2) 2:3934(first 6) 3:1538(first 12) 4:798(first 36) 5:254(first 60) 6:123(first 300) 7:36(first 420) 8:13(first 840) 9:2(first 5460) 10:3(first 2520)
+X=100000 sum_h=181467 sum_Hprime=221351 max_Hprime_over_h=4.000000 at=27720
+ h counts: 0:1(first 1) 1:34390(first 2) 2:50290(first 6) 3:14780(first 42) 4:538(first 1218) 5:1(first 71862)
+ H' counts: 0:1(first 1) 1:30614(first 2) 2:39465(first 6) 3:16411(first 12) 4:8379(first 36) 5:2922(first 60) 6:1483(first 300) 7:434(first 420) 8:179(first 840) 9:62(first 5460) 10:33(first 2520) 11:12(first 20160) 12:5(first 27720)
+X=1000000 sum_h=1843119 sum_Hprime=2262099 max_Hprime_over_h=5.666667 at=720720
+ h counts: 0:1(first 1) 1:333041(first 2) 2:498181(first 6) 3:161428(first 42) 4:7313(first 1218) 5:36(first 71862)
+ H' counts: 0:1(first 1) 1:290273(first 2) 2:395425(first 6) 3:171504(first 12) 4:86787(first 36) 5:31557(first 60) 6:15861(first 300) 7:4833(first 420) 8:2360(first 840) 9:799(first 5460) 10:260(first 2520) 11:252(first 20160) 12:63(first 27720) 13:19(first 138600) 14:4(first 526680) 15:1(first 360360) 17:1(first 720720)
+X=10000000 sum_h=18638557 sum_Hprime=22974593 max_Hprime_over_h=6.000000 at=3603600
+ h counts: 0:1(first 1) 1:3249172(first 2) 2:4952663(first 6) 3:1709222(first 42) 4:88317(first 1218) 5:625(first 71862)
+ H' counts: 0:1(first 1) 1:2785709(first 2) 2:3955938(first 6) 3:1775622(first 12) 4:887971(first 36) 5:335833(first 60) 6:163977(first 300) 7:52822(first 420) 8:26323(first 840) 9:9076(first 5460) 10:2571(first 2520) 11:2994(first 20160) 12:755(first 27720) 13:295(first 138600) 14:70(first 526680) 15:15(first 360360) 16:13(first 1801800) 17:13(first 720720) 18:2(first 3603600)
+X=100000000 sum_h=188002209 sum_Hprime=232473132 max_Hprime_over_h=7.000000 at=61261200
+ h counts: 0:1(first 1) 1:31847761(first 2) 2:49321699(first 6) 3:17819558(first 42) 4:1002536(first 1218) 5:8438(first 71862) 6:7(first 33651530)
+ H' counts: 0:1(first 1) 1:26937407(first 2) 2:39566587(first 6) 3:18247241(first 12) 4:9042236(first 36) 5:3514887(first 60) 6:1680864(first 300) 7:563002(first 420) 8:277775(first 840) 9:97424(first 5460) 10:27620(first 2520) 11:31072(first 20160) 12:8901(first 27720) 13:3531(first 138600) 14:889(first 526680) 15:223(first 360360) 16:154(first 1801800) 17:105(first 720720) 18:60(first 3603600) 19:13(first 13693680) 20:7(first 12252240) 21:1(first 61261200)
+X=1000000000 sum_h=1893190155 sum_Hprime=2346925784 max_Hprime_over_h=8.333333 at=931170240
+ h counts: 0:1(first 1) 1:313179108(first 2) 2:491658574(first 6) 3:184057917(first 42) 4:11002108(first 1218) 5:102036(first 71862) 6:256(first 33651530)
+ H' counts: 0:1(first 1) 1:261842799(first 2) 2:395651875(first 6) 3:186576581(first 12) 4:91809938(first 36) 5:36402274(first 60) 6:17147472(first 300) 7:5900145(first 420) 8:2883744(first 840) 9:1019717(first 5460) 10:295860(first 2520) 11:315774(first 20160) 12:97698(first 27720) 13:38864(first 138600) 14:10829(first 526680) 15:2661(first 360360) 16:1700(first 1801800) 17:975(first 720720) 18:814(first 3603600) 19:192(first 13693680) 20:47(first 12252240) 21:32(first 61261200) 22:1(first 869909040) 23:3(first 453332880) 24:3(first 232792560) 25:1(first 931170240)
